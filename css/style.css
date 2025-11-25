@@ -1,0 +1,73 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0a0a;
+      color: white;
+    }
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+      position: sticky;
+      top: 0;
+    }
+    header h1 {
+      color: #0ff;
+      letter-spacing: 2px;
+    }
+    nav a {
+      margin-left: 20px;
+      color: white;
+      text-decoration: none;
+    }
+    .hero {
+      height: 90vh;
+      background: url("../img/download.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      text-shadow: 0 0 20px #0ff;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 10px auto;
+    }
+    .btn {
+      background: #0ff;
+      padding: 12px 28px;
+      border-radius: 8px;
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 15px;
+      display: inline-block;
+    }
+    section {
+      padding: 60px 40px;
+    }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .spec-box {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px #0ff3;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
